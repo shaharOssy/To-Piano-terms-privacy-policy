@@ -8,7 +8,7 @@ This version takes effect upon publication, subject to any notice or acceptance 
 
 To Piano is an Android piano practice and music-learning application (Google Play package `piano.melody.tiles`). It is provided by Shahar Ossy, an independent developer in Israel ("we", "us" or "our"). We are the controller of personal information for which we determine the purposes and means of processing. Contact: [shahar.piano.tuner@gmail.com](mailto:shahar.piano.tuner@gmail.com).
 
-This policy explains how information is handled when you use To Piano, visit its legal pages or contact us for support. It covers both newer and earlier versions of the app. Features, permissions and third-party services may differ by version, device and region. Section 6 describes analytics in earlier versions and the removal of that integration in newer versions as they become available. Section 7 describes planned age-based advertising features, which are not part of the existing advertising system.
+This policy explains how information is handled when you use To Piano, visit its legal pages or contact us for support. It covers both newer and earlier versions of the app. Features, permissions and third-party services may differ by version, device and region. Section 6 describes analytics in earlier versions and the removal of that integration in newer versions as they become available. Section 7 describes age screening and advertising privacy choices in newer versions that include these features. Section 4 describes advertising in versions without age-based screening.
 
 Please read this policy together with the Terms of Use. Accepting the Terms is not consent to personalized advertising or to other optional processing for which a separate choice is required.
 
@@ -41,7 +41,7 @@ We do not need you to provide your full name, telephone number or an identity do
 
 ## 4. Advertising in versions without age-based screening
 
-To Piano may show banner and interstitial advertisements supplied through Google AdMob. In the existing advertising system, ad requests are configured for child-directed and under-age treatment for all users, rather than for personalized advertising. Earlier published versions were also described in our privacy notice as using non-personalized advertising; their precise SDK configurations may differ.
+To Piano may show banner and interstitial advertisements supplied through Google AdMob. In versions without age-based screening, ad requests are configured for child-directed and under-age treatment for all users, rather than for personalized advertising. Earlier published versions were also described in our privacy notice as using non-personalized advertising; their precise SDK configurations may differ.
 
 Non-personalized or child-directed advertising does not mean that no personal information is processed. Technical processing can still be necessary to deliver ads, limit repetition, measure delivery, maintain security and prevent invalid traffic. Google's advertising SDK supports identifiers in permitted configurations; Google documents restrictions on advertising-identifier transmission for requests receiving child-directed treatment. The presence of an identifier-related permission in an app is not, by itself, a statement that the identifier is transmitted in every request.
 
@@ -51,9 +51,9 @@ Google explains its practices in its [Privacy Policy](https://policies.google.co
 
 ## 5. Children and families
 
-To Piano is intended for a mixed audience, including children, teenagers and adults. We take children's privacy into account in the design of the app and its advertising. The applicable legal definition of a child and the age at which a person may give independent privacy consent can differ by country and purpose. Our planned advertising threshold of 18 is a product safeguard and is not a statement that every jurisdiction has the same legal age threshold.
+To Piano is intended for a mixed audience, including children, teenagers and adults. We take children's privacy into account in the design of the app and its advertising. The applicable legal definition of a child and the age at which a person may give independent privacy consent can differ by country and purpose. Our advertising threshold of 18 is a product safeguard and is not a statement that every jurisdiction has the same legal age threshold.
 
-Our existing advertising system is configured for child-directed treatment regardless of age. If age-based advertising is introduced, children and teenagers will not receive personalized or remarketing ads, and users whose age cannot be established will receive child-protective treatment or no advertising. Where a child's personal information requires verified parental authorization, we must obtain that authorization or refrain from the processing. The existence of a parental notice or a Terms of Use acceptance is not a substitute for such authorization.
+Versions without age-based screening use the treatment described in section 4. In versions with age-based screening, users classified as under 18 receive child-directed advertising treatment, without personalized or remarketing ads. Advertising requests are blocked while the user's age is unknown or the required onboarding and privacy checks remain incomplete. Additional safeguards apply as required by law and platform policies. Where a child's personal information requires verified parental authorization, we must obtain that authorization or refrain from the processing. The existence of a parental notice or a Terms of Use acceptance is not a substitute for such authorization.
 
 A parent or legal guardian may contact us to ask what personal information relating to a child is held, request access or deletion, withdraw applicable authorization, or ask that further collection cease. We will handle these requests under applicable law, verify authority proportionately and work with relevant providers where necessary. If we learn that a child's information has been collected without a legally required authorization, we will take the steps required to stop or remedy that processing, including deletion where required.
 
@@ -67,18 +67,22 @@ The GameAnalytics integration has been removed from newer app code prepared for 
 
 Historical information may remain subject to the provider's applicable processing terms, retention rules, deletion requirements and the configuration of the former integration. We will assess requests concerning such information and cooperate with the provider as necessary and as required by law. Contact us using the address in section 1, or consult the [GameAnalytics privacy notice](https://www.gameanalytics.com/trust/privacy-notice) and [data retention and deletion policy](https://www.gameanalytics.com/trust/data-retention-and-deletion-policy). We do not claim that historical information has been deleted unless that has been established.
 
-## 7. Planned age screening and advertising choices
+## 7. Age screening and advertising choices
 
-We plan to introduce a neutral age-screening process to apply age-appropriate safeguards. The intended screen asks for month and year of birth, not the day of birth, a name or identity document. The intended implementation stores this information or the necessary derived age information locally and uses it to determine the applicable advertising and privacy treatment. It is not intended to send the month or year of birth to an advertising provider; the applicable age-treatment classification and privacy signals may be communicated to that provider. The user will be informed about the purpose and consequences of the age question when it is introduced.
+In versions that include age screening, To Piano asks for your month and year of birth to determine the applicable advertising and privacy treatment. The screen does not ask for your day of birth, name or identity document. The month and year are stored locally and are not sent to an advertising provider by the age-screening feature. The resulting age-treatment classification and applicable privacy signals may be communicated to Google. The age classification is based on the information entered and is recalculated over time. To account for the absence of an exact day of birth, the adult advertising category begins in the month following the user's 18th birthday month.
 
-Under the planned system:
+**Advertising according to age and region.** In these versions:
 
-- Children and users of unknown age will receive child-protective advertising treatment or no advertising.
-- Teenagers will not receive personalized or remarketing ads; further restrictions will apply as required by their age and jurisdiction.
-- Personalized advertising will be available only to users aged 18 or older who affirmatively choose it, and only where legally and contractually permitted. Advertising privacy choices will be obtained through an appropriate consent mechanism, including Google UMP where applicable.
-- A user who declines personalization or withdraws consent will receive only advertising permitted in those circumstances, or no advertising. Access to core piano features will not depend on consenting to optional personalized advertising.
+- Users classified as under 18 receive child-directed advertising treatment, with personalization disabled and the app's advertising content rating restricted to G. Users of unknown age do not receive ads while age screening remains incomplete.
+- Users classified as adults may receive personalized advertising when permitted by applicable law, Google policies and their applicable privacy choices. The app uses an advertising content rating of PG for adult requests. Personalized advertising does not require a separate affirmative choice in every region; where prior consent is required, it must be obtained before the relevant processing takes place.
+- Google User Messaging Platform (UMP) checks applicable privacy requirements and manages the advertising choices provided through its forms. Google and applicable advertising partners may use the categories of information described in section 3 for permitted advertising purposes. Personalized advertising may use information about interests or previous activity; non-personalized or limited advertising may still involve technical processing for delivery, measurement, security and fraud prevention.
+- If a required consent or privacy check cannot be completed, the app does not treat that failure as permission to use a more permissive advertising treatment. Advertising may be unavailable until the applicable requirements can be satisfied.
 
-Before starting age-based advertising, we will update this policy to reflect the actual implementation and provide the applicable choices and disclosures. The planned system will provide a way to manage or withdraw advertising consent where required. If we cannot determine a permitted advertising treatment, we will not use a more permissive treatment merely because an age or consent check failed.
+**European privacy choices.** For eligible adult users in the European Economic Area (EEA), the United Kingdom and Switzerland, the app uses Google's consent form to request the applicable permissions, including consent to personalized advertising and to device storage or access where required. Users can accept, decline or manage the choices offered. The form identifies the relevant advertising purposes and providers as applicable.
+
+**US state privacy choices.** For eligible users in US states covered by the app's Google privacy messaging, the app provides an opt-out of the sale or sharing of personal information and targeted advertising through Google's applicable privacy controls. The terms sale and sharing may have broader meanings under state privacy laws than a sale of information for money. The app communicates the applicable choices through Google's privacy platform. Other rights provided by applicable law remain available, including through the contact method in section 12.
+
+**Changing your choices.** Where the in-app advertising privacy form is available, open the app's three-dot menu and select **Privacy options** to revisit your choices, withdraw consent or exercise the applicable advertising opt-out. You may also contact us to exercise applicable rights, as described in section 12. Declining or withdrawing permission for optional ad personalization does not, by itself, prevent access to core piano features. Depending on applicable rules and signals, non-personalized or limited ads may still be shown, or advertising may be unavailable. These privacy choices do not constitute an ad-removal purchase or guarantee an ad-free experience. A valid ad-removal entitlement is governed by the applicable purchase terms.
 
 ## 8. Possible future usage analytics and diagnostics
 
@@ -93,7 +97,7 @@ Where applicable law requires a legal basis, we use personal information for the
 - To supply requested features, verify purchases and fulfill applicable contractual obligations, where the processing is necessary for those purposes.
 - For legitimate interests in operating and securing the app, responding to support requests, diagnosing problems and preventing fraud, only when that ground is available and the interests do not override the rights of the individual. Children's interests and rights require particular care.
 - To comply with applicable legal obligations, respond to valid legal requests and establish, exercise or defend legal claims, where permitted.
-- On the basis of consent where required, such as future optional ad personalization. You may withdraw consent for future processing without affecting the lawfulness of earlier processing based on that consent.
+- On the basis of consent where required, including personalized advertising and device storage or access where consent is required. You may withdraw consent for future processing without affecting the lawfulness of earlier processing based on that consent.
 
 The legal grounds above do not replace more specific rules governing children's information, advertising, tracking, device access or electronic communications. We will not rely on a broad claim of legitimate interests to bypass a required consent.
 
@@ -118,7 +122,7 @@ Our service providers may process information in Israel and other countries, inc
 
 ## 12. Your choices, requests and rights
 
-You can manage device permissions, remove local files and app data, avoid optional external links, and contact us to exercise applicable privacy rights. When advertising privacy controls are available in your version, you can use them to manage the choices for which they are provided. Removing the app does not, on its own, exercise your rights against third parties.
+You can manage device permissions, remove local files and app data, avoid optional external links, and contact us to exercise applicable privacy rights. When advertising privacy controls are available in your version and region, open the three-dot menu and select Privacy options to manage the choices described in section 7. Removing the app does not, on its own, exercise your rights against third parties.
 
 Depending on the applicable law, you may have rights to know what personal information is handled, receive access or a copy, correct inaccurate information, request deletion, restrict or object to processing, withdraw consent, obtain portable information, and opt out of applicable sales, sharing or targeted advertising. You may also have the right to appeal a decision about a request or complain to a competent data protection authority. We will not penalize you for exercising a legally protected privacy right.
 
